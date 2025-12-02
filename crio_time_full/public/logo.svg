@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 400 120" fill="none">
+  <rect width="400" height="120" rx="18" fill="#ffffff"/>
+  <g transform="translate(24,20)">
+    <circle cx="28" cy="28" r="28" fill="#e63c7a"/>
+    <path d="M44 20 L70 20 L70 36 L44 36 Z" fill="#1f1f1f" opacity="0.06"/>
+    <text x="72" y="40" font-family="Inter, Arial" font-size="28" font-weight="700" fill="#111827">Crio <tspan fill="#e63c7a">Time</tspan></text>
+  </g>
+</svg>
